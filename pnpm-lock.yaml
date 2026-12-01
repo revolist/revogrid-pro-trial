@@ -12,23 +12,23 @@ importers:
   .:
     dependencies:
       '@revolist/gantt':
-        specifier: npm:@revolist/gantt-trial@4.3.2
-        version: '@revolist/gantt-trial@4.3.2'
+        specifier: npm:@revolist/gantt-trial@4.4.3
+        version: '@revolist/gantt-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/pivot':
-        specifier: npm:@revolist/pivot-trial@4.3.2
-        version: '@revolist/pivot-trial@4.3.2'
+        specifier: npm:@revolist/pivot-trial@4.4.3
+        version: '@revolist/pivot-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/revogrid':
         specifier: 4.32.0
         version: 4.32.0
       '@revolist/revogrid-pro':
-        specifier: npm:@revolist/rv-pro-trial@4.3.2
-        version: '@revolist/rv-pro-trial@4.3.2'
+        specifier: npm:@revolist/rv-pro-trial@4.4.3
+        version: '@revolist/rv-pro-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@tanstack/query-core@5.104.5)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/scheduler':
-        specifier: npm:@revolist/scheduler-trial@4.3.2
-        version: '@revolist/scheduler-trial@4.3.2'
+        specifier: npm:@revolist/scheduler-trial@4.4.3
+        version: '@revolist/scheduler-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/ui':
         specifier: 4.3.2
-        version: 4.3.2
+        version: 4.3.2(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
       preact:
         specifier: 10.29.1
         version: 10.29.1
@@ -45,6 +45,43 @@ importers:
 
 packages:
 
+  '@angular/common@22.3.0':
+    resolution: {integrity: sha512-bM49PPn/W1GaW9dqqS3n+JfQ7q3Jz7/gBFQV3t6hY45dPYyTcWW0WupM4QLuPWMrcYVRCc2+VnZt7Wihuqx1xQ==}
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
+    peerDependencies:
+      '@angular/core': 22.3.0
+      rxjs: ^6.5.3 || ^7.4.0
+
+  '@angular/core@22.3.0':
+    resolution: {integrity: sha512-wGXoO1eiBa5xPF7Y+Vm9eVj7W7x7drRv3StF2HubXX6l/osaIxeQc9ewaHaWl/teywr/LlGblu5ClKE65wF0Zw==}
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
+    peerDependencies:
+      '@angular/compiler': 22.3.0
+      rxjs: ^6.5.3 || ^7.4.0
+      zone.js: ~0.15.0 || ~0.16.0
+    peerDependenciesMeta:
+      '@angular/compiler':
+        optional: true
+      zone.js:
+        optional: true
+
+  '@babel/helper-string-parser@7.29.15':
+    resolution: {integrity: sha512-C2FuapQ2Kh1OnVHAoLi5rD3GBJ8COb9Q609T6HEpLqaBAo560PDP5OxBE5dCI/h951MBO/+bCUYU5SZ+8ZlV+w==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.29.7':
+    resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/parser@7.29.15':
+    resolution: {integrity: sha512-RpKWyisHoP81twtSCgmE02iU0RnPcq1DN5bBEbpUePrjA9Q3wXhufnCJrrayPpoZieqFh3zyZQqwtSK0gGccRA==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
+  '@babel/types@7.29.15':
+    resolution: {integrity: sha512-/XKpKDakL//LZ66bq1XsZOswuqeI5MZqPLDu18o3XdkU1fNJ7bdPtzgnc4ZNS+bBGHV0FJG8jjb8SwcC3nNVQQ==}
+    engines: {node: '>=6.9.0'}
+
   '@formulajs/formulajs@4.6.1':
     resolution: {integrity: sha512-QkHPCaHljG4SRT5TNOIBx4ClgQYyLlblwthF4tJP5GsWEJ7uD8eu+yN9RyCl3NCQdpWIEdtJb+pnQpuceywrLA==}
     hasBin: true
@@ -52,6 +89,9 @@ packages:
   '@fortawesome/fontawesome-free@7.3.1':
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
     engines: {node: '>=6'}
+
+  '@jridgewell/sourcemap-codec@1.6.0':
+    resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
 
   '@noble/ciphers@1.3.0':
     resolution: {integrity: sha512-2I0gnIVPtfnMw9ee9h1dJG7tp81+8Ob3OJb3Mv37rx5L40/b0i7djjCVvGOVqc9AEIQyvyu1i6ypKdFw8R8gQw==}
@@ -69,16 +109,30 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@revolist/charts-trial@4.3.2':
-    resolution: {integrity: sha512-yENpQPui++9Ent4E5dwA6KHvT+wOJCHHb9I5bcSlcIqO1zk8Se0ijyNzlTbYF4g8mL+C2BtH9/zLW+8P9dxvZQ==, tarball: https://trial.rv-grid.com/@revolist/charts-trial/-/c8b167f6d09903300756e550ddde56defe95257e}
+  '@revolist/angular-datagrid@4.32.4':
+    resolution: {integrity: sha512-/91w1BiMfg3z3waMYQbAyz4BzYmhtgJXtHEQ1LpprKQfKPH5R5Fr/+n3xYYrMOxcA7mm2AEuB9plsckAZcxSpg==}
+
+  '@revolist/charts-trial@4.4.3':
+    resolution: {integrity: sha512-LRHRk4+dvvLvFLPfNEYxnpH77Aj7ZyMToXDWRV/Qkbbx2usvSqta6QMUht+F94cKUmtpH2uESImMU24KdhX9+g==, tarball: https://trial.rv-grid.com/@revolist/charts-trial/-/de7875b8a897ab7c435d5779d214673f38bad216}
     peerDependencies:
       '@revolist/revogrid': 4.32.0
 
-  '@revolist/gantt-trial@4.3.2':
-    resolution: {integrity: sha512-2UQKhs16wUGkOQG2Mw6Adx7jmsRQPCtGDECcpOfItBaNN0V0ja+A5YW2Xv49sPE8Nz86CBhtxvK+XnmWvl62wg==, tarball: https://trial.rv-grid.com/@revolist/gantt-trial/-/ddddbd2bfa3b440412bfeb7e3f1fcf07f425337b}
+  '@revolist/gantt-trial@4.4.3':
+    resolution: {integrity: sha512-LS4Ge6OgCp8RWtueW/cJMxD4khGpSvagkSswqMYhz9uoZpOD9yrAfzFuyUkrudKx9d82arFowBjOYeAvdDyG/g==, tarball: https://trial.rv-grid.com/@revolist/gantt-trial/-/978450d6c5f597b5d004738327e419d70b501ada}
+    peerDependencies:
+      '@angular/core': '>=22.2.0'
+      react: '>=18'
+      vue: ^3.5.0
 
-  '@revolist/pivot-trial@4.3.2':
-    resolution: {integrity: sha512-0jpIiyGM7oE0XyLX/QfMFAypA2IVv/rw5Ch8UrvKnPQFUIQZKk+L1zPb8KnxOaaUVybDkQJ7tle9fBFF///EQw==, tarball: https://trial.rv-grid.com/@revolist/pivot-trial/-/f18fd21f7b1a77d15c43936b50b59b9a68e6e88d}
+  '@revolist/pivot-trial@4.4.3':
+    resolution: {integrity: sha512-QVFYcKRCER7ng0hnn+qXjrZTkdqDetGXbC7pcP2sddrWxRUtyoq6xlUTjKB6h7BtkEgpRiGRsFqLJMF4riUoZQ==, tarball: https://trial.rv-grid.com/@revolist/pivot-trial/-/2283283cb440f42cee25c4d1a4c3c297ab12674f}
+    peerDependencies:
+      '@angular/core': '>=22.2.0'
+      react: '>=18'
+      vue: ^3.5.0
+
+  '@revolist/react-datagrid@4.32.4':
+    resolution: {integrity: sha512-LK7M0+4kE/RCUqo+OyHnH5GxX00v6SXxcEbgk9+a1lQE/OoJK/wcGhX13uwgLzgELXorKZ7R9CWe+lLAjVkU9w==}
 
   '@revolist/revo-dropdown@3.0.12':
     resolution: {integrity: sha512-fZqkde1fL7NeCaQSbpv4G2wMvD3HV73xklcsGV4AUUJv0bC8h0UEBrud+08PP4DVOumtJ7euhQjIOxznQMK+9A==}
@@ -92,11 +146,22 @@ packages:
   '@revolist/revogrid@4.32.0':
     resolution: {integrity: sha512-pabm2ITtE4MYQMW2b/BJmrmMSJKxIYRXpBVzZFzopLL5TzeDFbUV7lfWzvK4zVG9bB9KUYHCGiHwl2MMEtvQPg==}
 
-  '@revolist/rv-pro-trial@4.3.2':
-    resolution: {integrity: sha512-nJyFjnTP2m6yE9InfHmuZELUnqoqX4hrAzckzxQTVF8rdLKH2UfBV2L7b8V01CMq6n/OccymwWT4GciNRO7dfg==, tarball: https://trial.rv-grid.com/@revolist/rv-pro-trial/-/35842dd46666eb2899f109a7303a36b020c91ba0}
+  '@revolist/rv-pro-trial@4.4.3':
+    resolution: {integrity: sha512-kgHLOEjssEbLNR5wW58ObmnqS62tn42B8/Iv/HdevcyBdjyWh83/rAYGp3Fn1CDEatJlt6cKcVIsa8TL5oPdjQ==, tarball: https://trial.rv-grid.com/@revolist/rv-pro-trial/-/4e2d95fcc5ea0bbd0048a76435bfe9faa9d3cae3}
+    peerDependencies:
+      '@angular/common': '>=22.2.0'
+      '@angular/core': '>=22.2.0'
+      '@revolist/angular-datagrid': ^4.32.4
+      '@revolist/react-datagrid': ^4.32.4
+      '@revolist/vue3-datagrid': ^4.32.4
+      '@tanstack/query-core': 5.104.5
+      '@types/pdfmake': 0.3.3
+      preact: ^10.29.1
+      react: '>=18'
+      vue: ^3.5.0
 
-  '@revolist/scheduler-trial@4.3.2':
-    resolution: {integrity: sha512-EW+a9tegt3gGkX+uq9KgJz77HRedE9BYnfV8Fsx2l/c5bCrOySdBnkWGniW7AqPyhGpLqYHfhI+XDlj79f8U6g==, tarball: https://trial.rv-grid.com/@revolist/scheduler-trial/-/d8c0a773b6791fa790aae461b7d12463381f5eb9}
+  '@revolist/scheduler-trial@4.4.3':
+    resolution: {integrity: sha512-7yv7RTZnqAYqgETZh+B7sjYlISiRAwWKb91Hk4cxBm23Zcr+wsnk2nxhsrCaojOu/0Du+dpBYU+RlfVAJJEtcQ==, tarball: https://trial.rv-grid.com/@revolist/scheduler-trial/-/fbbd533d357a6fb86f907ef7153feddb1dea6649}
 
   '@revolist/ui@4.3.2':
     resolution: {integrity: sha512-STxmBefuyT4tcNhqIJ3U4Liy4hEDnZswKrOvKSYWRSnQskxsCa5k9IC8ZsaEYc7Dk8TxgMRernL6ywHD/KgwCQ==}
@@ -120,6 +185,9 @@ packages:
         optional: true
       vue:
         optional: true
+
+  '@revolist/vue3-datagrid@4.32.4':
+    resolution: {integrity: sha512-d2Afbvtm/hzOKJNqbuO6WaZ61oKmm/cbwCq9STXZS8G2Sg2HCu+xY96Uvj1UnDBFYHLLmD6wpP0jAwRnaLeS2g==}
 
   '@rolldown/binding-android-arm64@1.2.3':
     resolution: {integrity: sha512-zrJtHDcaZJ1Fp7xf4hNl+7seH9Cn/N5TwLYkhgXREtBwAd/jaqW3uqeHxpDugJLVICWg4eW44kOQEGJ1r6jCGw==}
@@ -274,6 +342,33 @@ packages:
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
+  '@vue/compiler-core@3.5.46':
+    resolution: {integrity: sha512-yb+N8/mgBcoeqCJPVyJI/D3OphLrSMXnB3ZQUNmRLU/1fsMW4bFfdJWNi9oIj7+EA3ULKKkP7b/VCpcYQYeiuQ==}
+
+  '@vue/compiler-dom@3.5.46':
+    resolution: {integrity: sha512-Bj3lCSw3DQnDRDxw115XqdLDd0+18Nftlgd8OXSGG+ud74hxJIE17eYrM+VWgQrTMsvJbLh9Hzf2MkwAzru36Q==}
+
+  '@vue/compiler-sfc@3.5.46':
+    resolution: {integrity: sha512-hjUvMxGh+QIgegwksfp6BRBYleE/a8veZHvTR6sa+o+bM4HU+WnrUZlhN0X+pDcsl8Lhwmbu72xPvLMk3XUwog==}
+
+  '@vue/compiler-ssr@3.5.46':
+    resolution: {integrity: sha512-qebChL3aP0m1k+TlSf+fZWvOwAf3flBCi5o+n01ykR3DX4mTIWheFltmoiQ12+z66/4cGeXqbB2P7sPWkGhQNQ==}
+
+  '@vue/reactivity@3.5.46':
+    resolution: {integrity: sha512-+FHtYTvGxgFoX3oRs7soz6JHizGv50Q26WJN6PWtXuTLXRfkfUpDUTRuoTA/kiZVVt8NMeMpsPQLh9h++ReUjQ==}
+
+  '@vue/runtime-core@3.5.46':
+    resolution: {integrity: sha512-eJUzKAUaHAmtnys/l9qduPzUnBrYMkmsCU7TN+vbSOSpm8kcETT7nacKxIO4MBej/XiOraVzq+lSeZv7o1//jQ==}
+
+  '@vue/runtime-dom@3.5.46':
+    resolution: {integrity: sha512-6L7lbBvXTYBFFjIt25a0pgdpmn3Ns8RqUnNVibRzF4bgyiWJvqOhKEV5MXYWKlCttZE3aGeJN8mveo+6IrIKXA==}
+
+  '@vue/server-renderer@3.5.46':
+    resolution: {integrity: sha512-4mc0YWREc6OZ5pDCigvKPDzIUV+aciiH92yvyTS6xaHHxW/80rMceQQn11pYe7OEEBt2YQgYWR9zF8QF30GJUQ==}
+
+  '@vue/shared@3.5.46':
+    resolution: {integrity: sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==}
+
   base64-js@0.0.8:
     resolution: {integrity: sha512-3XSA2cR/h/73EzlXXdU6YNycmYI7+kicTxks4eJg2g39biHR84slg2+des+p7iHYhbRg/udIS4TD53WabcOUkw==}
     engines: {node: '>= 0.4'}
@@ -299,6 +394,9 @@ packages:
     resolution: {integrity: sha512-3Pe/CF1Nn94hyhIYpjtiLhdCoEoz0DqQ+988E9gmeEdQZlojxnOb74wctFyuwWQHzqyf9X7C7MG8juUpqBJT8w==}
     engines: {node: '>=0.8'}
 
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
   d3-path@3.1.0:
     resolution: {integrity: sha512-p3KP5HCf/bvjBSSKuXid6Zqijx7wIfNW+J/maPs+iwR35at5JCbLUT0LzF1cnjbCHWhqzQTIN2Jpe8pRebIEFQ==}
     engines: {node: '>=12'}
@@ -317,6 +415,9 @@ packages:
   entities@7.0.1:
     resolution: {integrity: sha512-TWrgLOFUQTH994YUyl1yT4uyavY5nNB5muff+RtWaqNVCAK408b5ZnnbNAUEWLTCpum9w6arT70i1XdQ4UeOPA==}
     engines: {node: '>=0.12'}
+
+  estree-walker@2.0.2:
+    resolution: {integrity: sha512-Rfkk/Mp/DL7JVje3u18FxFujQlTNR2q6QfMSMB7AvCBx91NGj/ba3kCfza0f6dVDbw7YlRf/nDrn7pQrCCyQ/w==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -429,8 +530,16 @@ packages:
   linebreak@1.1.0:
     resolution: {integrity: sha512-MHp03UImeVhB7XZtjd0E4n6+3xr5Dq/9xI/5FptGk5FrbDR3zagPa2DS6U8ks/3HjbKWG9Q1M2ufOzxV2qLYSQ==}
 
+  magic-string@0.30.21:
+    resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
+
   nanoid@3.3.18:
     resolution: {integrity: sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w==}
+    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
+    hasBin: true
+
+  nanoid@3.3.20:
+    resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
@@ -471,8 +580,16 @@ packages:
     resolution: {integrity: sha512-u82N74LFzG8ca+dD8puPnplTXoGH4fTPpVGuIbt36G3qvNlkvfD0lEAZSxaly3KX8TS/L1A1gsCEmvKmBcVbkQ==}
     engines: {node: ^10 || ^12 || >=14}
 
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+    engines: {node: ^10 || ^12 || >=14}
+
   preact@10.29.1:
     resolution: {integrity: sha512-gQCLc/vWroE8lIpleXtdJhTFDogTdZG9AjMUpVkDf2iTCNwYNWA+u16dL41TqUDJO4gm2IgrcMv3uTpjd4Pwmg==}
+
+  react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
+    engines: {node: '>=0.10.0'}
 
   restructure@3.0.2:
     resolution: {integrity: sha512-gSfoiOEA0VPE6Tukkrr7I0RBdE0s7H1eFCDBk05l1KIQT1UIKNc5JZy6jdyW6eYH3aR3g5b3PuL77rq0hvwtAw==}
@@ -482,6 +599,9 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
+  rxjs@7.8.2:
+    resolution: {integrity: sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==}
+
   sax@1.6.1:
     resolution: {integrity: sha512-42tBVwLWnaQvW5zc4HbZrTuWccECCZfBi92FDuwtqxasH+JbPB3/FOKb1m222K42R4WxuxzzMsTswfzgtSu64Q==}
     engines: {node: '>=11.0.0'}
@@ -489,6 +609,10 @@ packages:
   source-map-js@1.2.1:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
+    engines: {node: '>=6.0.0'}
 
   tiny-inflate@1.0.3:
     resolution: {integrity: sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw==}
@@ -557,6 +681,14 @@ packages:
       yaml:
         optional: true
 
+  vue@3.5.46:
+    resolution: {integrity: sha512-0kW5CgfjMPBqmH158049SaE1muufp+K/ZyrwvSEwrwYky6QB7zL2y8kXfruneKb9O12eh0xAJL6CVSpzb9o0Kg==}
+    peerDependencies:
+      typescript: '*'
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   whatwg-mimetype@3.0.0:
     resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
     engines: {node: '>=12'}
@@ -583,12 +715,38 @@ packages:
 
 snapshots:
 
+  '@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2)':
+    dependencies:
+      '@angular/core': 22.3.0(rxjs@7.8.2)
+      rxjs: 7.8.2
+      tslib: 2.8.1
+
+  '@angular/core@22.3.0(rxjs@7.8.2)':
+    dependencies:
+      rxjs: 7.8.2
+      tslib: 2.8.1
+
+  '@babel/helper-string-parser@7.29.15': {}
+
+  '@babel/helper-validator-identifier@7.29.7': {}
+
+  '@babel/parser@7.29.15':
+    dependencies:
+      '@babel/types': 7.29.15
+
+  '@babel/types@7.29.15':
+    dependencies:
+      '@babel/helper-string-parser': 7.29.15
+      '@babel/helper-validator-identifier': 7.29.7
+
   '@formulajs/formulajs@4.6.1':
     dependencies:
       bessel: 1.0.2
       jstat: 1.9.6
 
   '@fortawesome/fontawesome-free@7.3.1': {}
+
+  '@jridgewell/sourcemap-codec@1.6.0': {}
 
   '@noble/ciphers@1.3.0': {}
 
@@ -600,7 +758,13 @@ snapshots:
     dependencies:
       playwright: 1.62.1
 
-  '@revolist/charts-trial@4.3.2(@revolist/revogrid@4.32.0)':
+  '@revolist/angular-datagrid@4.32.4':
+    dependencies:
+      '@revolist/revogrid': 4.32.0
+      '@stencil/core': 4.43.5
+      tslib: 2.8.1
+
+  '@revolist/charts-trial@4.4.3(@revolist/revogrid@4.32.0)':
     dependencies:
       '@revolist/revogrid': 4.32.0
       '@tanstack/query-core': 5.104.5
@@ -612,27 +776,49 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@revolist/gantt-trial@4.3.2':
+  '@revolist/gantt-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
+      '@angular/core': 22.3.0(rxjs@7.8.2)
       '@fortawesome/fontawesome-free': 7.3.1
       '@revolist/revogrid': 4.32.0
       '@revolist/revogrid-column-date': 2.0.27
       '@revolist/revogrid-column-select': 3.2.4
-      '@revolist/rv-pro-trial': 4.3.2
+      '@revolist/rv-pro-trial': 4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@tanstack/query-core@5.104.5)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
       '@tanstack/query-core': 5.104.5
+      react: 19.3.1
+      vue: 3.5.46(typescript@5.8.3)
+    transitivePeerDependencies:
+      - '@angular/common'
+      - '@revolist/angular-datagrid'
+      - '@revolist/react-datagrid'
+      - '@revolist/vue3-datagrid'
+      - '@types/pdfmake'
+      - preact
 
-  '@revolist/pivot-trial@4.3.2':
+  '@revolist/pivot-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
+      '@angular/core': 22.3.0(rxjs@7.8.2)
       '@fortawesome/fontawesome-free': 7.3.1
-      '@revolist/charts-trial': 4.3.2(@revolist/revogrid@4.32.0)
+      '@revolist/charts-trial': 4.4.3(@revolist/revogrid@4.32.0)
       '@revolist/revogrid': 4.32.0
-      '@revolist/rv-pro-trial': 4.3.2
+      '@revolist/rv-pro-trial': 4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@tanstack/query-core@5.104.5)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
       '@tanstack/query-core': 5.104.5
       fflate: 0.8.3
       preact: 10.29.1
+      react: 19.3.1
+      vue: 3.5.46(typescript@5.8.3)
     transitivePeerDependencies:
+      - '@angular/common'
+      - '@revolist/angular-datagrid'
+      - '@revolist/react-datagrid'
+      - '@revolist/vue3-datagrid'
+      - '@types/pdfmake'
       - bufferutil
       - utf-8-validate
+
+  '@revolist/react-datagrid@4.32.4':
+    dependencies:
+      '@revolist/revogrid': 4.32.0
 
   '@revolist/revo-dropdown@3.0.12': {}
 
@@ -645,25 +831,49 @@ snapshots:
 
   '@revolist/revogrid@4.32.0': {}
 
-  '@revolist/rv-pro-trial@4.3.2':
+  '@revolist/rv-pro-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@tanstack/query-core@5.104.5)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
+      '@angular/common': 22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2)
+      '@angular/core': 22.3.0(rxjs@7.8.2)
       '@formulajs/formulajs': 4.6.1
+      '@revolist/angular-datagrid': 4.32.4
+      '@revolist/react-datagrid': 4.32.4
       '@revolist/revogrid': 4.32.0
+      '@revolist/vue3-datagrid': 4.32.4
       '@tanstack/query-core': 5.104.5
       '@types/pdfmake': 0.3.3
-      pdfmake: 0.3.9
       preact: 10.29.1
+      react: 19.3.1
+      vue: 3.5.46(typescript@5.8.3)
       write-excel-file: 4.1.1
 
-  '@revolist/scheduler-trial@4.3.2':
+  '@revolist/scheduler-trial@4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
       '@fortawesome/fontawesome-free': 7.3.1
       '@revolist/revogrid': 4.32.0
-      '@revolist/rv-pro-trial': 4.3.2
+      '@revolist/rv-pro-trial': 4.4.3(@angular/common@22.3.0(@angular/core@22.3.0(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(rxjs@7.8.2))(@revolist/angular-datagrid@4.32.4)(@revolist/react-datagrid@4.32.4)(@revolist/vue3-datagrid@4.32.4)(@tanstack/query-core@5.104.5)(@types/pdfmake@0.3.3)(preact@10.29.1)(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
       '@tanstack/query-core': 5.104.5
       pdfmake: 0.3.9
+    transitivePeerDependencies:
+      - '@angular/common'
+      - '@angular/core'
+      - '@revolist/angular-datagrid'
+      - '@revolist/react-datagrid'
+      - '@revolist/vue3-datagrid'
+      - '@types/pdfmake'
+      - preact
+      - react
+      - vue
 
-  '@revolist/ui@4.3.2': {}
+  '@revolist/ui@4.3.2(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
+    optionalDependencies:
+      '@angular/core': 22.3.0(rxjs@7.8.2)
+      react: 19.3.1
+      vue: 3.5.46(typescript@5.8.3)
+
+  '@revolist/vue3-datagrid@4.32.4':
+    dependencies:
+      '@revolist/revogrid': 4.32.0
 
   '@rolldown/binding-android-arm64@1.2.3':
     optional: true
@@ -769,6 +979,60 @@ snapshots:
     dependencies:
       '@types/node': 26.6.5
 
+  '@vue/compiler-core@3.5.46':
+    dependencies:
+      '@babel/parser': 7.29.15
+      '@vue/shared': 3.5.46
+      entities: 7.0.1
+      estree-walker: 2.0.2
+      source-map-js: 1.3.0
+
+  '@vue/compiler-dom@3.5.46':
+    dependencies:
+      '@vue/compiler-core': 3.5.46
+      '@vue/shared': 3.5.46
+
+  '@vue/compiler-sfc@3.5.46':
+    dependencies:
+      '@babel/parser': 7.29.15
+      '@vue/compiler-core': 3.5.46
+      '@vue/compiler-dom': 3.5.46
+      '@vue/compiler-ssr': 3.5.46
+      '@vue/shared': 3.5.46
+      estree-walker: 2.0.2
+      magic-string: 0.30.21
+      postcss: 8.5.34
+      source-map-js: 1.3.0
+
+  '@vue/compiler-ssr@3.5.46':
+    dependencies:
+      '@vue/compiler-dom': 3.5.46
+      '@vue/shared': 3.5.46
+
+  '@vue/reactivity@3.5.46':
+    dependencies:
+      '@vue/shared': 3.5.46
+
+  '@vue/runtime-core@3.5.46':
+    dependencies:
+      '@vue/reactivity': 3.5.46
+      '@vue/shared': 3.5.46
+
+  '@vue/runtime-dom@3.5.46':
+    dependencies:
+      '@vue/reactivity': 3.5.46
+      '@vue/runtime-core': 3.5.46
+      '@vue/shared': 3.5.46
+      csstype: 3.2.4
+
+  '@vue/server-renderer@3.5.46':
+    dependencies:
+      '@vue/compiler-ssr': 3.5.46
+      '@vue/runtime-dom': 3.5.46
+      '@vue/shared': 3.5.46
+
+  '@vue/shared@3.5.46': {}
+
   base64-js@0.0.8: {}
 
   base64-js@1.5.1: {}
@@ -789,6 +1053,8 @@ snapshots:
 
   clone@2.1.2: {}
 
+  csstype@3.2.4: {}
+
   d3-path@3.1.0: {}
 
   d3-shape@3.2.0:
@@ -800,6 +1066,8 @@ snapshots:
   dfa@1.2.0: {}
 
   entities@7.0.1: {}
+
+  estree-walker@2.0.2: {}
 
   fast-deep-equal@3.1.3: {}
 
@@ -898,7 +1166,13 @@ snapshots:
       base64-js: 0.0.8
       unicode-trie: 2.0.0
 
+  magic-string@0.30.21:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
   nanoid@3.3.18: {}
+
+  nanoid@3.3.20: {}
 
   pako@0.2.9: {}
 
@@ -941,7 +1215,15 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
+  postcss@8.5.34:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.3.0
+
   preact@10.29.1: {}
+
+  react@19.3.1: {}
 
   restructure@3.0.2: {}
 
@@ -965,9 +1247,15 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.3
       '@rolldown/binding-win32-x64-msvc': 1.2.3
 
+  rxjs@7.8.2:
+    dependencies:
+      tslib: 2.8.1
+
   sax@1.6.1: {}
 
   source-map-js@1.2.1: {}
+
+  source-map-js@1.3.0: {}
 
   tiny-inflate@1.0.3: {}
 
@@ -1002,6 +1290,16 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.5
       fsevents: 2.3.3
+
+  vue@3.5.46(typescript@5.8.3):
+    dependencies:
+      '@vue/compiler-dom': 3.5.46
+      '@vue/compiler-sfc': 3.5.46
+      '@vue/runtime-dom': 3.5.46
+      '@vue/server-renderer': 3.5.46
+      '@vue/shared': 3.5.46
+    optionalDependencies:
+      typescript: 5.8.3
 
   whatwg-mimetype@3.0.0: {}
 
