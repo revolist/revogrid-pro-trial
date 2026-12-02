@@ -58,7 +58,9 @@ let cleanup: MountCleanup | undefined;
 examples.forEach((example) => {
   const button = createControl(document, 'button', { type: 'button' });
   button.type = 'button';
-  button.className = controlAttributes('button', { class: 'switch-button' }).class;
+  button.className = controlAttributes('button', {
+    class: 'switch-button',
+  }).class;
   button.textContent = example.label;
   button.dataset.example = example.id;
   button.setAttribute('role', 'tab');
@@ -84,9 +86,19 @@ function setActiveExample(id: ExampleId) {
     history.replaceState(null, '', `#${example.id}`);
   }
 
-  switcherEl.querySelectorAll<HTMLButtonElement>('.switch-button').forEach((button) => {
-    button.classList.add('rv-segmented-switch-item'); button.setAttribute('aria-selected', String(button.dataset.example === example.id)); button.classList.toggle('on', button.getAttribute('aria-selected') === 'true');
-  });
+  switcherEl
+    .querySelectorAll<HTMLButtonElement>('.switch-button')
+    .forEach((button) => {
+      button.classList.add('rv-segmented-switch-item');
+      button.setAttribute(
+        'aria-selected',
+        String(button.dataset.example === example.id),
+      );
+      button.classList.toggle(
+        'on',
+        button.getAttribute('aria-selected') === 'true',
+      );
+    });
 
   cleanup?.();
   panelEl.replaceChildren();
@@ -100,5 +112,7 @@ function setActiveExample(id: ExampleId) {
  */
 function readExampleFromHash(): ExampleId {
   const id = window.location.hash.replace('#', '');
-  return examples.some((example) => example.id === id) ? (id as ExampleId) : 'tree';
+  return examples.some((example) => example.id === id)
+    ? (id as ExampleId)
+    : 'tree';
 }

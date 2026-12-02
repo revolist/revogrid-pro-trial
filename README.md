@@ -4,12 +4,12 @@ A polished Vite + TypeScript starter for exploring the split RevoGrid trial pack
 
 The app ships with four professional examples behind one top-level switch:
 
-| Example | What it shows | Good first file |
-| --- | --- | --- |
-| Tree | Hierarchical rows, row selection, row ordering, advanced filters, and Pro dropdown owner/status columns with polished styling | `src/examples/tree.ts` |
-| Pivot | Client-side pivot dimensions, rows, columns, values, subtotals, grand totals, and row grouping | `src/examples/pivot.config.ts` |
-| Gantt | Task hierarchy, dependencies, progress, timeline toolbar, resizing, and tooltips | `src/examples/gantt.ts` |
-| Scheduler | Full-week event scheduling with bookings, working hours, availability, conflict markers, and local callbacks | `src/examples/scheduler.ts` |
+| Example   | What it shows                                                                                                                 | Good first file                |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| Tree      | Hierarchical rows, row selection, row ordering, advanced filters, and Pro dropdown owner/status columns with polished styling | `src/examples/tree.ts`         |
+| Pivot     | Client-side pivot dimensions, rows, columns, values, subtotals, grand totals, and row grouping                                | `src/examples/pivot.config.ts` |
+| Gantt     | Task hierarchy, dependencies, progress, timeline toolbar, resizing, and tooltips                                              | `src/examples/gantt.ts`        |
+| Scheduler | Full-week event scheduling with bookings, working hours, availability, conflict markers, and local callbacks                  | `src/examples/scheduler.ts`    |
 
 ## Quick Start
 
@@ -44,13 +44,13 @@ Use the top switch to move between `Tree`, `Pivot`, `Gantt`, and `Scheduler`.
 
 ## Scripts
 
-| Command | Purpose |
-| --- | --- |
-| `pnpm dev` | Start the local Vite dev server |
-| `pnpm build` | Type-check and build the production bundle |
+| Command                 | Purpose                                              |
+| ----------------------- | ---------------------------------------------------- |
+| `pnpm dev`              | Start the local Vite dev server                      |
+| `pnpm build`            | Type-check and build the production bundle           |
 | `pnpm test:e2e:install` | Install the Chromium browser used by the smoke tests |
-| `pnpm test:e2e` | Run Playwright smoke tests for the trial examples |
-| `pnpm preview` | Preview the production build locally |
+| `pnpm test:e2e`         | Run Playwright smoke tests for the trial examples    |
+| `pnpm preview`          | Preview the production build locally                 |
 
 ## Project Layout
 
@@ -92,6 +92,7 @@ https://demo.rv-grid.com
 The Tree example is the best starting point for new users. It keeps the data flat with `id` and `parentId`, then lets `TreeDataPlugin` build the hierarchy.
 
 Professional touches included:
+
 - Expand and collapse toolbar actions.
 - Row selection and row ordering.
 - Advanced selection filters.
@@ -101,6 +102,7 @@ Professional touches included:
 ### Pivot
 
 The Pivot example separates configuration from runtime mounting:
+
 - `pivot.config.ts` explains the pivot model.
 - `pivot.data.ts` keeps the dataset easy to inspect.
 - `pivot.ts` shows the minimum plugin setup and row-grouping toggle.
@@ -108,6 +110,7 @@ The Pivot example separates configuration from runtime mounting:
 ### Gantt
 
 The Gantt example is intentionally simple:
+
 - Tasks and parent-child relationships.
 - Finish-to-start dependencies.
 - Working calendar.
@@ -118,6 +121,7 @@ The Gantt example is intentionally simple:
 ### Scheduler
 
 The Scheduler example demonstrates local Event Scheduler usage:
+
 - Full-week view starting on Sunday.
 - Scheduled events across day columns and hourly slots.
 - Working hours, blocked availability, and breaks.
@@ -142,17 +146,17 @@ false-positive result.
 
 ## Customization Guide
 
-| Goal | Edit |
-| --- | --- |
-| Add a new example tab | `src/examples/index.ts` |
-| Change base grid defaults | `src/shared/grid.ts` |
-| Change the app look and feel | `src/styles.css` |
-| Add Tree rows | `src/examples/tree.data.ts` |
+| Goal                                    | Edit                                        |
+| --------------------------------------- | ------------------------------------------- |
+| Add a new example tab                   | `src/examples/index.ts`                     |
+| Change base grid defaults               | `src/shared/grid.ts`                        |
+| Change the app look and feel            | `src/styles.css`                            |
+| Add Tree rows                           | `src/examples/tree.data.ts`                 |
 | Change Tree columns or dropdown styling | `src/examples/tree.ts` and `src/styles.css` |
-| Change Pivot fields or aggregations | `src/examples/pivot.config.ts` |
-| Change Gantt project data | `src/examples/gantt.data.ts` |
-| Change Scheduler owners or bookings | `src/examples/scheduler.data.ts` |
-| Extend smoke coverage | `tests/e2e/pro-trial.spec.ts` |
+| Change Pivot fields or aggregations     | `src/examples/pivot.config.ts`              |
+| Change Gantt project data               | `src/examples/gantt.data.ts`                |
+| Change Scheduler owners or bookings     | `src/examples/scheduler.data.ts`            |
+| Extend smoke coverage                   | `tests/e2e/pro-trial.spec.ts`               |
 
 ## Dependencies
 

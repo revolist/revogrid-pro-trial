@@ -15,5 +15,6 @@
 **Edge cases:** Unknown URL hashes fall back to the Tree example. Gantt uses a small, basic project snapshot so the trial stays fast and readable. Scheduler keeps all mutations local and does not persist changes across tab switches or page reloads.
 
 **Tests:**
+
 - Unit: Not applicable; this is example composition around packaged plugin APIs.
 - E2E: `pnpm test:e2e` starts the Vite trial app, verifies the Tree owner/status dropdown menus, and checks the Pivot, Gantt, and Scheduler examples render through the header switch.

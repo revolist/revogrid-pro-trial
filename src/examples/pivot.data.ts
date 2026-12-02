@@ -21,8 +21,13 @@ export function createPivotRows() {
           region,
           category,
           quarter,
-          revenue: 52000 + regionIndex * 12000 + categoryIndex * 8500 + quarterIndex * 6200,
-          orders: 140 + regionIndex * 18 + categoryIndex * 24 + quarterIndex * 11,
+          revenue:
+            52000 +
+            regionIndex * 12000 +
+            categoryIndex * 8500 +
+            quarterIndex * 6200,
+          orders:
+            140 + regionIndex * 18 + categoryIndex * 24 + quarterIndex * 11,
           margin: 24 + regionIndex * 3 + categoryIndex * 2 + quarterIndex,
         });
       }

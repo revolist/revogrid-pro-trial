@@ -15,7 +15,11 @@ import '@revolist/ui/styles.css';
  * @param description - Short explanatory copy below the heading.
  * @returns The action slot and grid host for the mounted example.
  */
-export function createPanelScaffold(parent: HTMLElement, title: string, description: string) {
+export function createPanelScaffold(
+  parent: HTMLElement,
+  title: string,
+  description: string,
+) {
   const toolbar = document.createElement('div');
   toolbar.className = 'panel-toolbar';
 
@@ -48,7 +52,9 @@ export function createPanelScaffold(parent: HTMLElement, title: string, descript
 export function createActionButton(label: string) {
   const button = createControl(document, 'button', { type: 'button' });
   button.type = 'button';
-  button.className = controlAttributes('button', { class: 'action-button' }).class;
+  button.className = controlAttributes('button', {
+    class: 'action-button',
+  }).class;
   button.textContent = label;
   return button;
 }
