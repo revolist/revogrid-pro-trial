@@ -18,11 +18,11 @@
   "license": "ISC",
   "description": "RevoGrid Pro Trial",
   "dependencies": {
-    "@revolist/gantt": "npm:@revolist/gantt-trial@4.4.3",
-    "@revolist/pivot": "npm:@revolist/pivot-trial@4.4.3",
+    "@revolist/gantt": "npm:@revolist/gantt-trial@4.4.5",
+    "@revolist/pivot": "npm:@revolist/pivot-trial@4.4.5",
     "@revolist/revogrid": "4.32.0",
-    "@revolist/revogrid-pro": "npm:@revolist/rv-pro-trial@4.4.3",
-    "@revolist/scheduler": "npm:@revolist/scheduler-trial@4.4.3",
+    "@revolist/revogrid-pro": "npm:@revolist/rv-pro-trial@4.4.5",
+    "@revolist/scheduler": "npm:@revolist/scheduler-trial@4.4.5",
     "@revolist/ui": "4.3.2",
     "preact": "10.29.1"
   },
