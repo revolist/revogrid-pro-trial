@@ -37,6 +37,11 @@ app.innerHTML = `
         </div>
         <nav class="example-switch rv-segmented-switch" aria-label="Example switch"></nav>
       </header>
+      <p class="trial-build-notice">
+        <strong>Trial build:</strong> These examples use obfuscated evaluation packages.
+        Performance, build resources, and CSP compatibility may differ from licensed packages.
+        <a href="https://pro.rv-grid.com/legal/trial/#trial-build-limitations">View trial limitations.</a>
+      </p>
       <main class="app-main">
         <section class="example-panel" id="example-panel"></section>
       </main>
