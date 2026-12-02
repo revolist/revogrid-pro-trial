@@ -91,6 +91,22 @@ h1 {
   line-height: 1.2;
 }
 
+.trial-build-notice {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--border);
+  background: var(--muted-bg);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.trial-build-notice a {
+  color: var(--foreground);
+  text-decoration: underline;
+}
+
 /* Header switch */
 .example-switch {
   display: inline-flex;

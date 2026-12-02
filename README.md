@@ -11,6 +11,24 @@ The app ships with four professional examples behind one top-level switch:
 | Gantt | Task hierarchy, dependencies, progress, timeline toolbar, resizing, and tooltips | `src/examples/gantt.ts` |
 | Scheduler | Full-week event scheduling with bookings, working hours, availability, conflict markers, and local callbacks | `src/examples/scheduler.ts` |
 
+## About the trial packages
+
+This starter uses trial packages through npm aliases. Imports such as
+`@revolist/pivot` resolve to their trial equivalents, as defined in
+`package.json`.
+
+Trial packages include code obfuscation and use different packaging from
+licensed distributions. These differences can affect runtime performance,
+build time, memory usage, bundle optimization, and debugging. Trial protection
+may also trigger `eval`-related Content Security Policy (CSP) restrictions or
+Electron security warnings.
+
+Use this starter to explore features and integration. Validate final performance
+and security requirements with the licensed package version you intend to use.
+
+[Read the trial build limitations](https://pro.rv-grid.com/legal/trial/#trial-build-limitations)
+or [contact us](mailto:info@rv-grid.com) if these differences block your evaluation.
+
 ## Quick Start
 
 Follow the [RevoGrid Pro trial installation guide](https://pro.rv-grid.com/guides/installation-npm-trial/)
