@@ -22,7 +22,11 @@ import { createSchedulerData } from './scheduler.data';
  * @param description - Short explanatory copy rendered above the grid.
  * @returns Cleanup function that removes the grid.
  */
-export function mountSchedulerExample(parent: HTMLElement, _title: string, _description: string): MountCleanup {
+export function mountSchedulerExample(
+  parent: HTMLElement,
+  _title: string,
+  _description: string,
+): MountCleanup {
   const host = document.createElement('div');
   const grid = createGrid();
   const scheduler = createSchedulerData();
@@ -30,7 +34,9 @@ export function mountSchedulerExample(parent: HTMLElement, _title: string, _desc
 
   host.className = 'grid-host';
 
-  const setEvents = (nextEvents: readonly typeof scheduler.events[number][]) => {
+  const setEvents = (
+    nextEvents: readonly (typeof scheduler.events)[number][],
+  ) => {
     events = [...nextEvents];
     Object.assign(grid, { source: events });
   };

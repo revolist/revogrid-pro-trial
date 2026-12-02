@@ -48,16 +48,76 @@ type OwnerOption = DropdownOption<TreeOwner> & {
  * product screens where users need to recognize a person quickly.
  */
 const ownerOptions: OwnerOption[] = [
-  { value: 'Maya Chen', label: 'Maya Chen', initials: 'MC', role: 'Product Lead', tone: 'blue' },
-  { value: 'Noah Smith', label: 'Noah Smith', initials: 'NS', role: 'API Engineer', tone: 'green' },
-  { value: 'Eva Green', label: 'Eva Green', initials: 'EG', role: 'Grid Engineer', tone: 'violet' },
-  { value: 'Liam Brown', label: 'Liam Brown', initials: 'LB', role: 'QA Lead', tone: 'amber' },
-  { value: 'Olivia Lee', label: 'Olivia Lee', initials: 'OL', role: 'Analytics Lead', tone: 'rose' },
-  { value: 'Mia Wilson', label: 'Mia Wilson', initials: 'MW', role: 'Data Analyst', tone: 'blue' },
-  { value: 'Ethan Davis', label: 'Ethan Davis', initials: 'ED', role: 'Export Owner', tone: 'green' },
-  { value: 'Ava Martin', label: 'Ava Martin', initials: 'AM', role: 'Operations', tone: 'violet' },
-  { value: 'James Clark', label: 'James Clark', initials: 'JC', role: 'Enablement', tone: 'amber' },
-  { value: 'Sofia Hall', label: 'Sofia Hall', initials: 'SH', role: 'Runbook Owner', tone: 'rose' },
+  {
+    value: 'Maya Chen',
+    label: 'Maya Chen',
+    initials: 'MC',
+    role: 'Product Lead',
+    tone: 'blue',
+  },
+  {
+    value: 'Noah Smith',
+    label: 'Noah Smith',
+    initials: 'NS',
+    role: 'API Engineer',
+    tone: 'green',
+  },
+  {
+    value: 'Eva Green',
+    label: 'Eva Green',
+    initials: 'EG',
+    role: 'Grid Engineer',
+    tone: 'violet',
+  },
+  {
+    value: 'Liam Brown',
+    label: 'Liam Brown',
+    initials: 'LB',
+    role: 'QA Lead',
+    tone: 'amber',
+  },
+  {
+    value: 'Olivia Lee',
+    label: 'Olivia Lee',
+    initials: 'OL',
+    role: 'Analytics Lead',
+    tone: 'rose',
+  },
+  {
+    value: 'Mia Wilson',
+    label: 'Mia Wilson',
+    initials: 'MW',
+    role: 'Data Analyst',
+    tone: 'blue',
+  },
+  {
+    value: 'Ethan Davis',
+    label: 'Ethan Davis',
+    initials: 'ED',
+    role: 'Export Owner',
+    tone: 'green',
+  },
+  {
+    value: 'Ava Martin',
+    label: 'Ava Martin',
+    initials: 'AM',
+    role: 'Operations',
+    tone: 'violet',
+  },
+  {
+    value: 'James Clark',
+    label: 'James Clark',
+    initials: 'JC',
+    role: 'Enablement',
+    tone: 'amber',
+  },
+  {
+    value: 'Sofia Hall',
+    label: 'Sofia Hall',
+    initials: 'SH',
+    role: 'Runbook Owner',
+    tone: 'rose',
+  },
 ];
 
 /**
@@ -80,7 +140,11 @@ const statusOptions: Array<DropdownOption<TreeStatus> & { tone: string }> = [
  * @param description - Short explanatory copy rendered above the grid.
  * @returns Cleanup function that removes listeners and the grid.
  */
-export function mountTreeExample(parent: HTMLElement, title: string, description: string): MountCleanup {
+export function mountTreeExample(
+  parent: HTMLElement,
+  title: string,
+  description: string,
+): MountCleanup {
   const { actions, host } = createPanelScaffold(parent, title, description);
   const expandButton = createActionButton('Expand all');
   const collapseButton = createActionButton('Collapse all');
@@ -95,7 +159,13 @@ export function mountTreeExample(parent: HTMLElement, title: string, description
     currency: currencyType,
     dropdown: ColumnDropdown,
   };
-  grid.plugins = [TreeDataPlugin, RowOrderPlugin, AdvanceFilterPlugin, RowSelectPlugin, RowOddPlugin];
+  grid.plugins = [
+    TreeDataPlugin,
+    RowOrderPlugin,
+    AdvanceFilterPlugin,
+    RowSelectPlugin,
+    RowOddPlugin,
+  ];
   grid.filter = {
     selection: {
       syncCellTemplate: {
@@ -110,8 +180,10 @@ export function mountTreeExample(parent: HTMLElement, title: string, description
     },
   });
 
-  const expandAll = () => grid.dispatchEvent(new CustomEvent(TREE_EXPAND_ALL_EVENT));
-  const collapseAll = () => grid.dispatchEvent(new CustomEvent(TREE_COLLAPSE_ALL_EVENT));
+  const expandAll = () =>
+    grid.dispatchEvent(new CustomEvent(TREE_EXPAND_ALL_EVENT));
+  const collapseAll = () =>
+    grid.dispatchEvent(new CustomEvent(TREE_COLLAPSE_ALL_EVENT));
 
   expandButton.addEventListener('click', expandAll);
   collapseButton.addEventListener('click', collapseAll);
@@ -169,11 +241,12 @@ function createTreeColumns(): ColumnRegular[] {
             children,
           ]);
         },
-        renderOption: (h, option) => h(
-          'div',
-          { class: 'owner-dropdown-option' },
-          renderOwnerChip(h, option as OwnerOption, 'menu'),
-        ),
+        renderOption: (h, option) =>
+          h(
+            'div',
+            { class: 'owner-dropdown-option' },
+            renderOwnerChip(h, option as OwnerOption, 'menu'),
+          ),
       },
       sortable: true,
       filter: ['selection'],
@@ -192,7 +265,9 @@ function createTreeColumns(): ColumnRegular[] {
           popupClassName: 'status-dropdown-menu',
         },
         renderSelectedValue: (h, selectedOptions, children) => {
-          const selected = selectedOptions[0] as (typeof statusOptions)[number] | undefined;
+          const selected = selectedOptions[0] as
+            | (typeof statusOptions)[number]
+            | undefined;
           return h('div', { class: 'status-dropdown-value' }, [
             selected
               ? renderStatusBadge(h, selected)
@@ -200,11 +275,12 @@ function createTreeColumns(): ColumnRegular[] {
             children,
           ]);
         },
-        renderOption: (h, option) => h(
-          'div',
-          { class: 'status-dropdown-option' },
-          renderStatusBadge(h, option as (typeof statusOptions)[number]),
-        ),
+        renderOption: (h, option) =>
+          h(
+            'div',
+            { class: 'status-dropdown-option' },
+            renderStatusBadge(h, option as (typeof statusOptions)[number]),
+          ),
       },
       filter: ['selection'],
     },
@@ -218,7 +294,11 @@ function createTreeColumns(): ColumnRegular[] {
   ];
 }
 
-type CellRenderFunction = (tag: string, props: Record<string, unknown>, children?: unknown) => unknown;
+type CellRenderFunction = (
+  tag: string,
+  props: Record<string, unknown>,
+  children?: unknown,
+) => unknown;
 
 /**
  * Render a user chip for the Owner cell or dropdown option.
@@ -227,7 +307,11 @@ type CellRenderFunction = (tag: string, props: Record<string, unknown>, children
  * @param option - Selected or candidate owner option.
  * @param mode - Compact cells hide the role; menu options include it.
  */
-function renderOwnerChip(h: CellRenderFunction, option: OwnerOption, mode: 'compact' | 'menu') {
+function renderOwnerChip(
+  h: CellRenderFunction,
+  option: OwnerOption,
+  mode: 'compact' | 'menu',
+) {
   return h('span', { class: `owner-chip owner-chip--${option.tone}` }, [
     h('span', { class: 'owner-avatar' }, option.initials),
     h('span', { class: 'owner-copy' }, [
@@ -243,6 +327,13 @@ function renderOwnerChip(h: CellRenderFunction, option: OwnerOption, mode: 'comp
  * @param h - RevoGrid render helper passed by the dropdown column type.
  * @param option - Selected or candidate status option.
  */
-function renderStatusBadge(h: CellRenderFunction, option: (typeof statusOptions)[number]) {
-  return h('span', { class: `status-badge status-badge--${option.tone}` }, option.label);
+function renderStatusBadge(
+  h: CellRenderFunction,
+  option: (typeof statusOptions)[number],
+) {
+  return h(
+    'span',
+    { class: `status-badge status-badge--${option.tone}` },
+    option.label,
+  );
 }

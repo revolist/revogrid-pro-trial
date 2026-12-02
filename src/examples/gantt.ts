@@ -22,7 +22,11 @@ import { createGanttProject } from './gantt.data';
  * @param description - Short explanatory copy rendered above the grid.
  * @returns Cleanup function that removes the toolbar and grid.
  */
-export function mountGanttExample(parent: HTMLElement, title: string, description: string): MountCleanup {
+export function mountGanttExample(
+  parent: HTMLElement,
+  title: string,
+  description: string,
+): MountCleanup {
   const { actions, host } = createPanelScaffold(parent, title, description);
   const pill = document.createElement('span');
   const grid = createGrid();

@@ -29,5 +29,9 @@ export type ExampleDefinition = {
    *
    * @returns Cleanup function that removes listeners and mounted elements.
    */
-  mount: (parent: HTMLElement, title: string, description: string) => MountCleanup;
+  mount: (
+    parent: HTMLElement,
+    title: string,
+    description: string,
+  ) => MountCleanup;
 };

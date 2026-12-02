@@ -19,7 +19,11 @@ import { createPivotRows } from './pivot.data';
  * @param description - Short explanatory copy rendered above the grid.
  * @returns Cleanup function that removes listeners and the grid.
  */
-export function mountPivotExample(parent: HTMLElement, title: string, description: string): MountCleanup {
+export function mountPivotExample(
+  parent: HTMLElement,
+  title: string,
+  description: string,
+): MountCleanup {
   const { actions, host } = createPanelScaffold(parent, title, description);
   const { label, input } = createToggle('Row grouping');
   const grid = createGrid();

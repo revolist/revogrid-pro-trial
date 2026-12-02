@@ -12,7 +12,13 @@ import type {
   EventSchedulerResourceEntity,
 } from '@revolist/scheduler';
 
-const draftEventColors = ['#9333ea', '#dc2626', '#0891b2', '#ca8a04', '#be185d'];
+const draftEventColors = [
+  '#9333ea',
+  '#dc2626',
+  '#0891b2',
+  '#ca8a04',
+  '#be185d',
+];
 
 /**
  * Complete data bundle consumed by the Scheduler example.
@@ -103,7 +109,9 @@ function createSchedulerConfig(): EventSchedulerConfig {
 /**
  * Build a colored draft for events created from empty week-view slots.
  */
-function createEventDraft(context: EventSchedulerCreateRangeContext): EventSchedulerEventEntity {
+function createEventDraft(
+  context: EventSchedulerCreateRangeContext,
+): EventSchedulerEventEntity {
   return {
     id: `draft-${context.startDateTime}`,
     resourceId: context.resourceId ?? 'maya',
@@ -120,9 +128,30 @@ function createEventDraft(context: EventSchedulerCreateRangeContext): EventSched
  */
 function createResources(): EventSchedulerResourceEntity[] {
   return [
-    { id: 'maya', name: 'Maya Chen', role: 'Product lead', group: 'People', color: '#7c3aed', capacity: 1 },
-    { id: 'noah', name: 'Noah Smith', role: 'API engineer', group: 'People', color: '#ea580c', capacity: 1 },
-    { id: 'eva', name: 'Eva Green', role: 'QA lead', group: 'People', color: '#16a34a', capacity: 1 },
+    {
+      id: 'maya',
+      name: 'Maya Chen',
+      role: 'Product lead',
+      group: 'People',
+      color: '#7c3aed',
+      capacity: 1,
+    },
+    {
+      id: 'noah',
+      name: 'Noah Smith',
+      role: 'API engineer',
+      group: 'People',
+      color: '#ea580c',
+      capacity: 1,
+    },
+    {
+      id: 'eva',
+      name: 'Eva Green',
+      role: 'QA lead',
+      group: 'People',
+      color: '#16a34a',
+      capacity: 1,
+    },
   ];
 }
 
@@ -132,11 +161,51 @@ function createResources(): EventSchedulerResourceEntity[] {
  */
 function createEvents(): EventSchedulerEventEntity[] {
   return [
-    event('kickoff', 'maya', 'Customer kickoff', '2026-06-08T09:00:00.000Z', '2026-06-08T10:00:00.000Z', 'confirmed', '#2563eb'),
-    event('setup', 'maya', 'Demo setup', '2026-06-08T10:00:00.000Z', '2026-06-08T11:00:00.000Z', 'planned', '#0f766e'),
-    event('qa-pass', 'eva', 'QA pass', '2026-06-09T13:00:00.000Z', '2026-06-09T16:00:00.000Z', 'planned', '#16a34a'),
-    event('roadmap', 'maya', 'Roadmap review', '2026-06-10T09:30:00.000Z', '2026-06-10T11:00:00.000Z', 'confirmed', '#7c3aed'),
-    event('api-sync', 'noah', 'API sync', '2026-06-11T14:00:00.000Z', '2026-06-11T15:30:00.000Z', 'completed', '#ea580c'),
+    event(
+      'kickoff',
+      'maya',
+      'Customer kickoff',
+      '2026-06-08T09:00:00.000Z',
+      '2026-06-08T10:00:00.000Z',
+      'confirmed',
+      '#2563eb',
+    ),
+    event(
+      'setup',
+      'maya',
+      'Demo setup',
+      '2026-06-08T10:00:00.000Z',
+      '2026-06-08T11:00:00.000Z',
+      'planned',
+      '#0f766e',
+    ),
+    event(
+      'qa-pass',
+      'eva',
+      'QA pass',
+      '2026-06-09T13:00:00.000Z',
+      '2026-06-09T16:00:00.000Z',
+      'planned',
+      '#16a34a',
+    ),
+    event(
+      'roadmap',
+      'maya',
+      'Roadmap review',
+      '2026-06-10T09:30:00.000Z',
+      '2026-06-10T11:00:00.000Z',
+      'confirmed',
+      '#7c3aed',
+    ),
+    event(
+      'api-sync',
+      'noah',
+      'API sync',
+      '2026-06-11T14:00:00.000Z',
+      '2026-06-11T15:30:00.000Z',
+      'completed',
+      '#ea580c',
+    ),
   ];
 }
 

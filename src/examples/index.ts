@@ -18,28 +18,32 @@ export const examples: ExampleDefinition[] = [
     id: 'tree',
     label: 'Tree',
     title: 'Tree view',
-    description: 'Start here: parent rows open into child rows, with simple expand and collapse controls.',
+    description:
+      'Start here: parent rows open into child rows, with simple expand and collapse controls.',
     mount: mountTreeExample,
   },
   {
     id: 'pivot',
     label: 'Pivot',
     title: 'Pivot analysis',
-    description: 'A compact sales dataset grouped by region, category, quarter, and totals.',
+    description:
+      'A compact sales dataset grouped by region, category, quarter, and totals.',
     mount: mountPivotExample,
   },
   {
     id: 'gantt',
     label: 'Gantt',
     title: 'Gantt planner',
-    description: 'A simple project plan with task hierarchy, dependencies, progress, and timeline controls.',
+    description:
+      'A simple project plan with task hierarchy, dependencies, progress, and timeline controls.',
     mount: mountGanttExample,
   },
   {
     id: 'scheduler',
     label: 'Scheduler',
     title: 'Event scheduler',
-    description: 'A local full-week view with bookings, working hours, availability, and conflict markers.',
+    description:
+      'A local full-week view with bookings, working hours, availability, and conflict markers.',
     mount: mountSchedulerExample,
   },
 ];
