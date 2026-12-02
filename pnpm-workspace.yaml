@@ -1,6 +1,9 @@
 
 overrides:
-  '@revolist/revogrid': '4.32.0'
+  '@revolist/angular-datagrid': '4.32.4'
+  '@revolist/react-datagrid': '4.32.4'
+  '@revolist/vue3-datagrid': '4.32.4'
+  '@revolist/revogrid': '4.32.4'
 
 minimumReleaseAgeExclude:
   - '@revolist/gantt-trial@4.3.2'

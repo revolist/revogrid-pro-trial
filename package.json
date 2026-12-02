@@ -20,10 +20,10 @@
   "dependencies": {
     "@revolist/gantt": "npm:@revolist/gantt-trial@4.4.5",
     "@revolist/pivot": "npm:@revolist/pivot-trial@4.4.5",
-    "@revolist/revogrid": "4.32.0",
+    "@revolist/revogrid": "4.32.4",
     "@revolist/revogrid-pro": "npm:@revolist/rv-pro-trial@4.4.5",
     "@revolist/scheduler": "npm:@revolist/scheduler-trial@4.4.5",
-    "@revolist/ui": "4.3.2",
+    "@revolist/ui": "4.4.1",
     "preact": "10.29.1"
   },
   "devDependencies": {
@@ -33,7 +33,10 @@
   },
   "pnpm": {
     "overrides": {
-      "@revolist/revogrid": "4.32.0"
+      "@revolist/revogrid": "4.32.4",
+      "@revolist/angular-datagrid": "4.32.4",
+      "@revolist/react-datagrid": "4.32.4",
+      "@revolist/vue3-datagrid": "4.32.4"
     }
   },
   "overrides": {

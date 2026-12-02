@@ -182,7 +182,7 @@ false-positive result.
 - `@revolist/pivot` → `@revolist/pivot-trial@4.0.1`
 - `@revolist/gantt` → `@revolist/gantt-trial@4.0.1`
 - `@revolist/scheduler` → `@revolist/scheduler-trial@4.0.1`
-- `@revolist/revogrid@4.31.5`
+- `@revolist/revogrid@4.32.4`
 - `typescript`
 - `vite`
 - `@playwright/test`
