@@ -178,10 +178,10 @@ false-positive result.
 
 ## Dependencies
 
-- `@revolist/revogrid-pro` → `@revolist/rv-pro-trial@4.9.2`
-- `@revolist/pivot` → `@revolist/pivot-trial@4.9.2`
-- `@revolist/gantt` → `@revolist/gantt-trial@4.9.2`
-- `@revolist/scheduler` → `@revolist/scheduler-trial@4.9.2`
+- `@revolist/revogrid-pro` → `@revolist/rv-pro-trial@4.11.1`
+- `@revolist/pivot` → `@revolist/pivot-trial@4.11.1`
+- `@revolist/gantt` → `@revolist/gantt-trial@4.11.1`
+- `@revolist/scheduler` → `@revolist/scheduler-trial@4.11.1`
 - `@revolist/revogrid@4.32.4`
 - `typescript`
 - `vite`
