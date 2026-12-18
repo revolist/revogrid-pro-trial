@@ -191,11 +191,11 @@ false-positive result.
 
 This project installs from the public trial registry configured in `.npmrc`. No authentication token, npm login, licence key, form submission, or approval email is required for installation.
 
-The 30-day evaluation period begins when a trial grid first runs. Its first-use
-date is remembered in browser storage for the current origin and shared by all
-RevoGrid trial products on that origin. The footer shows the remaining days and
-becomes an expired-trial notice after day 30. The starter still opens and
-displays its data after expiry, but its grids become read-only.
+The trial builds in this starter (4.11.1) show a watermark after a short
+delay. The watermark is not a countdown, and continued editing does not extend
+the evaluation period. The [RevoGrid Pro License Agreement](https://rv-grid.com/pro/policies/license)
+governs the evaluation period and permitted use. Trial builds are for evaluation
+only, not for production use or redistribution.
 
 The main Pro trial package exposes the same Pro plugin modules as the full Pro
 package. Pivot, Gantt, Scheduler, and Kanban use separate trial packages. This
