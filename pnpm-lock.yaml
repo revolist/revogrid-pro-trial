@@ -15,23 +15,23 @@ importers:
   .:
     dependencies:
       '@revolist/gantt':
-        specifier: npm:@revolist/gantt-trial@4.11.1
-        version: '@revolist/gantt-trial@4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
+        specifier: npm:@revolist/gantt-trial@4.13.0
+        version: '@revolist/gantt-trial@4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/pivot':
-        specifier: npm:@revolist/pivot-trial@4.11.1
-        version: '@revolist/pivot-trial@4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
+        specifier: npm:@revolist/pivot-trial@4.13.0
+        version: '@revolist/pivot-trial@4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))'
       '@revolist/revogrid':
         specifier: 4.32.6
         version: 4.32.6
       '@revolist/revogrid-pro':
-        specifier: npm:@revolist/rv-pro-trial@4.11.1
-        version: '@revolist/rv-pro-trial@4.11.1'
+        specifier: npm:@revolist/rv-pro-trial@4.13.0
+        version: '@revolist/rv-pro-trial@4.13.0'
       '@revolist/scheduler':
-        specifier: npm:@revolist/scheduler-trial@4.11.1
-        version: '@revolist/scheduler-trial@4.11.1'
+        specifier: npm:@revolist/scheduler-trial@4.13.0
+        version: '@revolist/scheduler-trial@4.13.0'
       '@revolist/ui':
-        specifier: 4.11.1
-        version: 4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
+        specifier: 4.13.0
+        version: 4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))
       preact:
         specifier: 10.29.1
         version: 10.29.1
@@ -105,20 +105,20 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@revolist/charts-trial@4.11.1':
-    resolution: {integrity: sha512-SMSNH/TEVMLJ1DVAuW4CIoB0xzqEIUmCch/I5FGp0XQnmeQl2PokhBSEqcaDTWXIwTG7vHHGNlKVA2toNjViFg==, tarball: https://trial.rv-grid.com/@revolist/charts-trial/-/eddcde71ceaf8bb7975e875d24b91c2f80a45b74}
+  '@revolist/charts-trial@4.13.0':
+    resolution: {integrity: sha512-O/IM1AHBHi8XAGJpEApTPTnUNg+Dds31Zw72i1Cxb/i6AUXRpuRYcFMHeYaCT5ls2aqxnpyZR9EvYoySx//YWA==, tarball: https://trial.rv-grid.com/@revolist/charts-trial/-/0917a058f9510a4dcec071f4f309f1885c9b6663}
     peerDependencies:
       '@revolist/revogrid': 4.32.6
 
-  '@revolist/gantt-trial@4.11.1':
-    resolution: {integrity: sha512-Aj9LvgMg1rR+hGKycorWKnH0GBkMHTkFW3KlqrpkpaMKfSHrFbr8DlFAWYjahyN5zwqYllZXyCFe3L/072DGpg==, tarball: https://trial.rv-grid.com/@revolist/gantt-trial/-/21f8623d9c23af71986d0b60e838ca71e9dee85a}
+  '@revolist/gantt-trial@4.13.0':
+    resolution: {integrity: sha512-+XJlM7KRI6kSUoi2TyVwmhoLqy5685LhYu9318SoR+KkBRLUP/jMCI66WMPE+PpwAne67ZiE4NMW86Dbb6pmcw==, tarball: https://trial.rv-grid.com/@revolist/gantt-trial/-/5e41434b717799918663c2228421e5f6db3c3d8d}
     peerDependencies:
       '@angular/core': '>=22.2.0'
       react: '>=18'
       vue: ^3.5.0
 
-  '@revolist/pivot-trial@4.11.1':
-    resolution: {integrity: sha512-Lu55JpC4xu1CP70yVT2duSRZorPTwE81mPiNVdGL0jfltHWbvrPHRjdQXMyd4P3fWKxdJO6098AXjTa6Q+Z0PA==, tarball: https://trial.rv-grid.com/@revolist/pivot-trial/-/7bc66094295deace9924d57f78ad8b9173a2a7cf}
+  '@revolist/pivot-trial@4.13.0':
+    resolution: {integrity: sha512-DEXhIXU8W2GvsC9egiSHBnL6rUR25iTfZBQZmCV6Y/zR1gDSPIb+hg0Uhw7k/aEwEtBZkNaQrSlyY6lt1NvuRQ==, tarball: https://trial.rv-grid.com/@revolist/pivot-trial/-/30b42000a43ed0a1e0910a2fb256544f256e1f35}
     peerDependencies:
       '@angular/core': '>=22.2.0'
       react: '>=18'
@@ -136,14 +136,14 @@ packages:
   '@revolist/revogrid@4.32.6':
     resolution: {integrity: sha512-zjrbT/wAfoWbqkwfvA4R2zsVWntA5ii+qoCSrD6tdbjnYJr9azzrpa8+DcpmLFZLwcWWS6yyg6kPWCxfidEtoQ==}
 
-  '@revolist/rv-pro-trial@4.11.1':
-    resolution: {integrity: sha512-eeffedYoc4dtByY7LzeCBSMaIDUNXA8MYkbsfUGeSqC097+0H4HbT9OySccADpsttE5zu5dAwk0ejw4ipCM0xw==, tarball: https://trial.rv-grid.com/@revolist/rv-pro-trial/-/df9298472873e0b2d516f6019e71fbec25a81e98}
+  '@revolist/rv-pro-trial@4.13.0':
+    resolution: {integrity: sha512-BroDIyskCGWfn0vu8N1cZqVW9szg8RHfC0IDHm67ZOdjQpPdZhDHYsTetIHmiMw1gfn2rPbRUknOP9wiO6wMCg==, tarball: https://trial.rv-grid.com/@revolist/rv-pro-trial/-/8a139638b0b8fce9bbf5dac9d1bffbb128ad39f0}
 
-  '@revolist/scheduler-trial@4.11.1':
-    resolution: {integrity: sha512-jVvOhLaHpdbtisQOkLg04aAOjr9y2pGfbljRVmztLrcnt7N0nnVhaslIcqo4U0CI1VPURLH6v7bpxVOHVqwtzA==, tarball: https://trial.rv-grid.com/@revolist/scheduler-trial/-/ff702130035914bddd5041b4878f9596d655e755}
+  '@revolist/scheduler-trial@4.13.0':
+    resolution: {integrity: sha512-nyKEBGoW0OZ/adq8LbXEK6SoHS4JCq2DFvIVRLLm72s55aVv5c7ib8kf1Hyhx3ze3XwC2dzkMIZzB+blrCdD0Q==, tarball: https://trial.rv-grid.com/@revolist/scheduler-trial/-/4c71a838e51686650afe5c434481daa3b6cdb78b}
 
-  '@revolist/ui@4.11.1':
-    resolution: {integrity: sha512-5ZRDK6krvN7Gf+70gs8kN9AY3cAmzBM1uPhmDJHNBFUwvJUWWBmdT+oVgH5AuOvzEPdUXQnnKC2v6VNRHhB9yA==}
+  '@revolist/ui@4.13.0':
+    resolution: {integrity: sha512-AHk+KrJAEPjhWEQpAICmbL6mCPLRKbsIsJJa726EvO4xQleP4/tSvexAZ/pYC2YAvmvlIUFJ+FEFrbkYiMAUAA==}
     peerDependencies:
       '@angular/core': '>=20'
       pdfjs-dist: ^6.4.299
@@ -722,7 +722,7 @@ snapshots:
     dependencies:
       playwright: 1.62.1
 
-  '@revolist/charts-trial@4.11.1(@revolist/revogrid@4.32.6)':
+  '@revolist/charts-trial@4.13.0(@revolist/revogrid@4.32.6)':
     dependencies:
       '@revolist/revogrid': 4.32.6
       '@tanstack/query-core': 5.104.5
@@ -734,25 +734,25 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@revolist/gantt-trial@4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
+  '@revolist/gantt-trial@4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
       '@angular/core': 22.3.0(rxjs@7.8.2)
       '@fortawesome/fontawesome-free': 7.3.1
       '@revolist/revogrid': 4.32.6
       '@revolist/revogrid-column-date': 2.0.27
       '@revolist/revogrid-column-select': 3.2.4
-      '@revolist/rv-pro-trial': 4.11.1
+      '@revolist/rv-pro-trial': 4.13.0
       '@tanstack/query-core': 5.104.5
       react: 19.3.1
       vue: 3.5.46(typescript@5.8.3)
 
-  '@revolist/pivot-trial@4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
+  '@revolist/pivot-trial@4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     dependencies:
       '@angular/core': 22.3.0(rxjs@7.8.2)
       '@fortawesome/fontawesome-free': 7.3.1
-      '@revolist/charts-trial': 4.11.1(@revolist/revogrid@4.32.6)
+      '@revolist/charts-trial': 4.13.0(@revolist/revogrid@4.32.6)
       '@revolist/revogrid': 4.32.6
-      '@revolist/rv-pro-trial': 4.11.1
+      '@revolist/rv-pro-trial': 4.13.0
       '@tanstack/query-core': 5.104.5
       fflate: 0.8.3
       preact: 10.29.1
@@ -773,22 +773,22 @@ snapshots:
 
   '@revolist/revogrid@4.32.6': {}
 
-  '@revolist/rv-pro-trial@4.11.1':
+  '@revolist/rv-pro-trial@4.13.0':
     dependencies:
       '@formulajs/formulajs': 4.6.1
       '@revolist/revogrid': 4.32.6
       fflate: 0.8.3
       write-excel-file: 4.1.1
 
-  '@revolist/scheduler-trial@4.11.1':
+  '@revolist/scheduler-trial@4.13.0':
     dependencies:
       '@fortawesome/fontawesome-free': 7.3.1
       '@revolist/revogrid': 4.32.6
-      '@revolist/rv-pro-trial': 4.11.1
+      '@revolist/rv-pro-trial': 4.13.0
       '@tanstack/query-core': 5.104.5
       pdfmake: 0.3.9
 
-  '@revolist/ui@4.11.1(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
+  '@revolist/ui@4.13.0(@angular/core@22.3.0(rxjs@7.8.2))(react@19.3.1)(vue@3.5.46(typescript@5.8.3))':
     optionalDependencies:
       '@angular/core': 22.3.0(rxjs@7.8.2)
       react: 19.3.1
