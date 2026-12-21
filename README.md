@@ -178,10 +178,10 @@ false-positive result.
 
 ## Dependencies
 
-- `@revolist/revogrid-pro` → `@revolist/rv-pro-trial@4.13.0`
-- `@revolist/pivot` → `@revolist/pivot-trial@4.13.0`
-- `@revolist/gantt` → `@revolist/gantt-trial@4.13.0`
-- `@revolist/scheduler` → `@revolist/scheduler-trial@4.13.0`
+- `@revolist/revogrid-pro` → `@revolist/rv-pro-trial@4.13.1`
+- `@revolist/pivot` → `@revolist/pivot-trial@4.13.1`
+- `@revolist/gantt` → `@revolist/gantt-trial@4.13.1`
+- `@revolist/scheduler` → `@revolist/scheduler-trial@4.13.1`
 - `@revolist/revogrid@4.32.4`
 - `typescript`
 - `vite`
@@ -191,7 +191,7 @@ false-positive result.
 
 This project installs from the public trial registry configured in `.npmrc`. No authentication token, npm login, licence key, form submission, or approval email is required for installation.
 
-The trial builds in this starter (4.13.0) show a watermark after a short
+The trial builds in this starter (4.13.1) show a watermark after a short
 delay. The watermark is not a countdown, and continued editing does not extend
 the evaluation period. The [RevoGrid Pro License Agreement](https://rv-grid.com/pro/policies/license)
 governs the evaluation period and permitted use. Trial builds are for evaluation
