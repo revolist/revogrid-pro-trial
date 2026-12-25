@@ -38,25 +38,33 @@ installation steps.
 Prerequisites:
 
 - Node.js 22.12 through 26.x. Node.js 24 LTS is used by release verification.
-- pnpm 10.5.2 or newer in the pnpm 10 line.
+- Corepack, or pnpm 10.5.2 or newer in the pnpm 10 line. pnpm 11 is not
+  supported by this starter.
 
-If pnpm is not installed, enable the version declared by this repository:
-
-```bash
-corepack enable
-corepack install
-```
+Clone the public repository and use the exact pnpm version declared in
+`package.json` through Corepack (no global shim changes required):
 
 ```bash
-pnpm install
-pnpm dev
+git clone https://github.com/revolist/revogrid-pro-trial.git
+cd revogrid-pro-trial
+corepack pnpm install --frozen-lockfile
+corepack pnpm dev
 ```
+
+If Corepack is unavailable, install a compatible pnpm 10 release using the
+[official pnpm installation instructions](https://pnpm.io/installation).
+Check `pnpm --version` before using `pnpm install --frozen-lockfile` and
+`pnpm dev` directly. Do not upgrade to pnpm 11 for this starter.
 
 Open the Vite URL, usually:
 
 ```text
 http://127.0.0.1:5173/
 ```
+
+The Tree example opens first. Click **Collapse all** and confirm the child task
+"API contracts" disappears; click **Expand all** and confirm it returns. This
+checks a working Pro feature, rather than only loading the core grid.
 
 Use the top switch to move between `Tree`, `Pivot`, `Gantt`, and `Scheduler`.
 
@@ -182,7 +190,7 @@ false-positive result.
 - `@revolist/pivot` → `@revolist/pivot-trial@4.13.4`
 - `@revolist/gantt` → `@revolist/gantt-trial@4.13.4`
 - `@revolist/scheduler` → `@revolist/scheduler-trial@4.13.4`
-- `@revolist/revogrid@4.32.4`
+- `@revolist/revogrid@4.32.6`
 - `typescript`
 - `vite`
 - `@playwright/test`
