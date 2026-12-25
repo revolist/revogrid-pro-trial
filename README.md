@@ -70,13 +70,16 @@ Use the top switch to move between `Tree`, `Pivot`, `Gantt`, and `Scheduler`.
 
 ## Scripts
 
-| Command                 | Purpose                                              |
-| ----------------------- | ---------------------------------------------------- |
-| `pnpm dev`              | Start the local Vite dev server                      |
-| `pnpm build`            | Type-check and build the production bundle           |
-| `pnpm test:e2e:install` | Install the Chromium browser used by the smoke tests |
-| `pnpm test:e2e`         | Run Playwright smoke tests for the trial examples    |
-| `pnpm preview`          | Preview the production build locally                 |
+Run these commands through Corepack to use the pinned version. If you have a
+compatible pnpm 10 installed directly, omit the `corepack` prefix.
+
+| Command                          | Purpose                                              |
+| -------------------------------- | ---------------------------------------------------- |
+| `corepack pnpm dev`              | Start the local Vite dev server                      |
+| `corepack pnpm build`            | Type-check and build the production bundle           |
+| `corepack pnpm test:e2e:install` | Install the Chromium browser used by the smoke tests |
+| `corepack pnpm test:e2e`         | Run Playwright smoke tests for the trial examples    |
+| `corepack pnpm preview`          | Preview the production build locally                 |
 
 ## Project Layout
 
@@ -160,13 +163,13 @@ The Scheduler example demonstrates local Event Scheduler usage:
 The e2e suite is intentionally simple and beginner-friendly:
 
 ```bash
-pnpm test:e2e:install # once on a new machine
-pnpm test:e2e
+corepack pnpm test:e2e:install # once on a new machine
+corepack pnpm test:e2e
 ```
 
 It starts an isolated Vite server on `127.0.0.1:41738`, opens each example,
-checks the top switch, verifies grids render, and confirms the Tree owner/status
-dropdowns display styled menu options. The fixed port is strict and Playwright
+checks the top switch, verifies grids render, exercises Tree collapse and
+expand, and confirms the Tree owner/status dropdowns display styled menu options. The fixed port is strict and Playwright
 never reuses an existing server, so an unrelated local app cannot produce a
 false-positive result.
 
@@ -234,7 +237,8 @@ the matching paid package version:
 ```
 
 Then configure paid registry access as described in the [paid installation
-guide](https://pro.rv-grid.com/guides/installation/) and run `pnpm install`.
+guide](https://pro.rv-grid.com/guides/installation/) and run
+`corepack pnpm install` (or `pnpm install` with a compatible pnpm 10).
 The existing imports, including
 `import '@revolist/revogrid-pro/styles.css'`, do not need to change.
 

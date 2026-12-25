@@ -91,6 +91,22 @@ test.describe('RevoGrid Pro trial examples', () => {
     await expect(page.locator('revo-grid')).toBeVisible();
   });
 
+  test('collapses and expands the Tree child task from the toolbar', async ({
+    page,
+  }) => {
+    await page.goto('/');
+    const child = page.getByText('API contracts', { exact: true });
+    const parent = page.getByText('Platform launch', { exact: true });
+    await expect(child).toBeVisible();
+    await expect(parent).toBeVisible();
+    await page.getByRole('button', { name: 'Collapse all' }).click();
+    await expect(child).toHaveCount(0);
+    await expect(parent).toBeVisible();
+    await page.getByRole('button', { name: 'Expand all' }).click();
+    await expect(child).toBeVisible();
+    await expect(parent).toBeVisible();
+  });
+
   test('shows user chips inside the Tree owner dropdown', async ({ page }) => {
     await page.goto('/#tree');
     await page.locator('.owner-chip').first().click();

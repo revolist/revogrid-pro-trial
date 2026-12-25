@@ -25,7 +25,9 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: 'pnpm dev --host 127.0.0.1 --port 41738 --strictPort',
+    // Use the locked local Vite executable rather than resolving a global pnpm.
+    command:
+      'node ./node_modules/vite/bin/vite.js --host 127.0.0.1 --port 41738 --strictPort',
     url: 'http://127.0.0.1:41738',
     reuseExistingServer: false,
     timeout: 60_000,
